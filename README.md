@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hi, I'm Yamini 
 
-<!--
-**yamininandigam-cmd/yamininandigam-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Data Analyst | Aspiring Data Scientist
+📊 Skilled in Python, SQL, Power BI, and Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+* Python, Pandas, NumPy
+* SQL, Data Analysis
+* Power BI, Excel
+* Machine Learning (SVD, Recommendation Systems)
+
+---
+
+## 📌 Featured Project
+
+🎬 **Movie Recommendation System**
+
+* Built using collaborative filtering (SVD)
+* Predicts user preferences for unseen movies
+* Recommends best movie per genre
+
+---
+
+## 🌱 Currently Learning
+
+* Advanced Machine Learning
+* Deep Learning
+* AI / GenAI
+* Real-world data applications
+
+---
+
+## 📫 Connect with me
+
+* GitHub: https://github.com/yamininandigam-cmd
+* LinkedIn: https://www.linkedin.com/in/yaminisaptala-nandigam-b1166b48/
