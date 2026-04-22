@@ -18,9 +18,8 @@
 
 📄 **Company Policy Chatbot (RAG)** 
 
-👉 Live Demo: https://huggingface.co/spaces/YOUR_USERNAME/company-policy-rag  
-👉 GitHub: https://github.com/YOUR_USERNAME/company-policy-rag
-
+👉 Live Demo: https://huggingface.co/spaces/yamini-nandigam/company-policy-rag  
+👉 GitHub: https://github.com/yamininandigam-cmd/company-policy-rag
 
 ## 🚀 Featured Project
 
