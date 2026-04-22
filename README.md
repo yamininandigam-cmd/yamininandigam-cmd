@@ -14,7 +14,11 @@
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
+
+📄 **Company Policy Chatbot (RAG)** 
+👉 Live Demo: https://huggingface.co/spaces/YOUR_USERNAME/company-policy-rag  
+👉 GitHub: https://github.com/YOUR_USERNAME/company-policy-rag
 
 🎬 **Movie Recommendation System**
 
