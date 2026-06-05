@@ -18,6 +18,7 @@ Currently expanding my expertise in Deep Learning, Generative AI, Agentic AI, an
 * Excel
 * Jupyter Notebook
 * Google Colab
+* VS Code
 
 ### Machine Learning & AI
 
